@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Animated Typing Header (Fixed width so text doesn't clip) -->
+<!-- Animated Typing Header -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1100&color=FF2A55&center=true&vCenter=true&width=960&lines=Hi+%F0%9F%91%8B%2C+I'm+Broyz+(Broyzdev_);Full-Stack+Dev+%7C+Cyber+Security+%26+Pentest;L2+Ops+Support+%7C+IT+SysAdmin+%7C+Game+Builder;there+is+always+a+way+in+every+difficulty" alt="Typing SVG" />
 </a>
@@ -23,6 +23,8 @@
 ---
 
 ### ⚡ About Me & Multi-Role Matrix
+
+<img align="right" alt="Broyz Animated GIF" width="320" src="https://media.tenor.com/LumRJytXorgAAAAC/pdi.gif" style="border-radius: 12px;" />
 
 ```bash
 $ cat << 'EOF' > ./broyz_identity.sh
