@@ -24,9 +24,6 @@
 
 ### ⚡ About Me & Multi-Role Matrix
 
-<!-- Right Side Animated Anonymous / Cyber Hacker GIF -->
-<img align="right" alt="Anonymous Cyber Animation" width="320" src="https://media.tenor.com/0m63x3mL5fAAAAAC/anonymous-hacker.gif" style="border-radius: 12px;" />
-
 ```bash
 $ cat << 'EOF' > ./broyz_identity.sh
 #!/usr/bin/env bash
