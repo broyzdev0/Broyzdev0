@@ -1,8 +1,8 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
+<!-- Animated Typing Header (Fixed width so text doesn't clip) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=1100&color=FF2A55&center=true&vCenter=true&width=780&lines=Hi+%F0%9F%91%8B%2C+I'm+Broyz+(Broyzdev_);Full-Stack+Dev+%7C+Cyber+Security+%26+Pentest;L2+Ops+Support+%7C+IT+SysAdmin+%7C+Game+Builder;there+is+always+a+way+in+every+difficulty" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1100&color=FF2A55&center=true&vCenter=true&width=960&lines=Hi+%F0%9F%91%8B%2C+I'm+Broyz+(Broyzdev_);Full-Stack+Dev+%7C+Cyber+Security+%26+Pentest;L2+Ops+Support+%7C+IT+SysAdmin+%7C+Game+Builder;there+is+always+a+way+in+every+difficulty" alt="Typing SVG" />
 </a>
 
 <br/>
